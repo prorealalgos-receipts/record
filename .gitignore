@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+# never in the public record: private indexes and name lists
+*.tsv
+renames.json
+private/
