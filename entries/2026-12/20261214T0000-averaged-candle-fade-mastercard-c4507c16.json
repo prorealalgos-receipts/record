@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261214T0000-averaged-candle-fade-mastercard-c4507c16",
+ "recorded_at": "2026-12-15T09:20:26Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "c4507c16f9cb31289e4efdb773ff6ca517476b66038f5ebb106873f48e61c4b7",
+ "receipt": {
+  "strategy": "Averaged Candle Fade",
+  "market": "Mastercard",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-14T00:00"
+ }
+}
