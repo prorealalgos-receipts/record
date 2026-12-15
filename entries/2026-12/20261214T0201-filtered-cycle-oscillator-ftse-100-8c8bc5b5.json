@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261214T0201-filtered-cycle-oscillator-ftse-100-8c8bc5b5",
+ "recorded_at": "2026-12-15T12:47:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "8c8bc5b5f08a741b70153d4df0f86db0da90db218a222ace25ebd30b0cbd812f",
+ "receipt": {
+  "strategy": "Filtered Cycle Oscillator",
+  "market": "FTSE 100",
+  "bar": "Daily",
+  "side": "Short",
+  "opened": "2026-12-14T02:01"
+ }
+}

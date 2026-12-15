@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261215T0000-quick-average-lift-gold-c4b6e5b7",
+ "recorded_at": "2026-12-15T12:47:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "c4b6e5b7fed50d0a33d05c7f1b52e6ffb1e767346bc37014a814169a32d0218c",
+ "receipt": {
+  "strategy": "Quick Average Lift",
+  "market": "Gold",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-11T00:00",
+  "closed": "2026-12-15T00:00",
+  "result_pct": "-0.52"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261214T0201-opening-price-trail-ride-ftse-100-f23e3f41",
+ "recorded_at": "2026-12-15T12:47:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "f23e3f41e4c96d60e6752f0df23ab45b03e85bf2e5039143ccc2afef5283cd85",
+ "receipt": {
+  "strategy": "Opening Price Trail Ride",
+  "market": "FTSE 100",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-11-27T02:00",
+  "closed": "2026-12-14T02:01",
+  "result_pct": "1.19"
+ }
+}

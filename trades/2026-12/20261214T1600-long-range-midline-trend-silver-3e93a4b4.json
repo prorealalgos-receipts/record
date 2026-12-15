@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261214T1600-long-range-midline-trend-silver-3e93a4b4",
+ "recorded_at": "2026-12-15T12:47:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "3e93a4b4067f9cab3f7679b046553e0f0093d5df07615244acb4524c00b0a93a",
+ "receipt": {
+  "strategy": "Long Range Midline Trend",
+  "market": "Silver",
+  "bar": "1 hour",
+  "side": "Long",
+  "opened": "2026-12-03T03:00",
+  "closed": "2026-12-14T16:00",
+  "result_pct": "-6.46"
+ }
+}
