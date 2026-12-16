@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261215T0400-volatility-release-entry-gold-f669e873",
+ "recorded_at": "2026-12-16T06:48:36Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "f669e873374f46966894bb03b5c95306b25f96a4fdb39dbedcb01f0d6607b23c",
+ "receipt": {
+  "strategy": "Volatility Release Entry",
+  "market": "Gold",
+  "bar": "1 hour",
+  "side": "Short",
+  "opened": "2026-12-10T21:00",
+  "closed": "2026-12-15T04:00",
+  "result_pct": "0.32"
+ }
+}

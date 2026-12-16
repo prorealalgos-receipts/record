@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261215T1100-synchronized-cross-entry-gold-31ab745b",
+ "recorded_at": "2026-12-16T06:48:36Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "31ab745b287f69dd14da3788623219877f9d44b71bc2d6bcf22bb055d97f4bde",
+ "receipt": {
+  "strategy": "Synchronized Cross Entry",
+  "market": "Gold",
+  "bar": "1 hour",
+  "side": "Short",
+  "opened": "2026-12-14T04:00",
+  "closed": "2026-12-15T11:00",
+  "result_pct": "0.26"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261215T1800-band-edge-day-reversal-crude-oil-94c64241",
+ "recorded_at": "2026-12-16T06:48:36Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "94c642416732121c2e36741030fe2b24efd231acb91a5ef8ca9f3af4eca52143",
+ "receipt": {
+  "strategy": "Band Edge Day Reversal",
+  "market": "Crude oil",
+  "bar": "1 hour",
+  "side": "Long",
+  "opened": "2026-12-15T14:00",
+  "closed": "2026-12-15T18:00",
+  "result_pct": "-1.68"
+ }
+}

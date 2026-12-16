@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261216T0115-stepped-oscillator-cross-dax-096e7298",
+ "recorded_at": "2026-12-16T06:48:36Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "096e72981067130c310f78f82baade00b7b42927100b8c16d6f91cf8099ecf42",
+ "receipt": {
+  "strategy": "Stepped Oscillator Cross",
+  "market": "DAX",
+  "bar": "Daily",
+  "side": "Short",
+  "opened": "2026-12-14T01:15",
+  "closed": "2026-12-16T01:15",
+  "result_pct": "1.73"
+ }
+}

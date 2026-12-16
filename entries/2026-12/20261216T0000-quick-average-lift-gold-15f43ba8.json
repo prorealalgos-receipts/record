@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261216T0000-quick-average-lift-gold-15f43ba8",
+ "recorded_at": "2026-12-16T06:48:36Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "15f43ba80ae6d428383f4474e0829aca03ea7e741eb532615a45588404ec94dc",
+ "receipt": {
+  "strategy": "Quick Average Lift",
+  "market": "Gold",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-16T00:00"
+ }
+}
