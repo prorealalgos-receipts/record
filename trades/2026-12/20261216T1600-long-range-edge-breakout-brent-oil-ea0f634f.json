@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261216T1600-long-range-edge-breakout-brent-oil-ea0f634f",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "ea0f634f9c4206b33a5c3fb4ebc39d7a515eab9f1bac43238e99f65415df0c15",
+ "receipt": {
+  "strategy": "Long Range Edge Breakout",
+  "market": "Brent oil",
+  "bar": "4 hours",
+  "side": "Short",
+  "opened": "2026-12-11T12:00",
+  "closed": "2026-12-16T16:00",
+  "result_pct": "-0.12"
+ }
+}

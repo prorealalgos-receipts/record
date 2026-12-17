@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261217T0000-monday-weakness-rebound-nasdaq-100-6b347719",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "6b3477191e35abacf5aef273e38f9a618d7325cc07f603ea1b218014c5b49cac",
+ "receipt": {
+  "strategy": "Monday Weakness Rebound",
+  "market": "Nasdaq 100",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-15T00:00",
+  "closed": "2026-12-17T00:00",
+  "result_pct": "1.05"
+ }
+}

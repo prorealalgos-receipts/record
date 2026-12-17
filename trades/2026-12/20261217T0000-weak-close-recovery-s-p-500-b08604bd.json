@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261217T0000-weak-close-recovery-s-p-500-b08604bd",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "b08604bd79c574fad9383dab7fab3375268f55262a502e0a6be7c5e94a0f08fe",
+ "receipt": {
+  "strategy": "Weak Close Recovery",
+  "market": "S&P 500",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-11T00:00",
+  "closed": "2026-12-17T00:00",
+  "result_pct": "-0.87"
+ }
+}

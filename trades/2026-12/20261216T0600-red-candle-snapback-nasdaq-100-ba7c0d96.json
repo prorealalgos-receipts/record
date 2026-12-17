@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261216T0600-red-candle-snapback-nasdaq-100-ba7c0d96",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "ba7c0d96e5384f6c85053e708f5d6b54567c76bd7c8ae7fb6cf058bf693c6a0b",
+ "receipt": {
+  "strategy": "Red Candle Snapback",
+  "market": "Nasdaq 100",
+  "bar": "4 hours",
+  "side": "Long",
+  "opened": "2026-12-15T22:00",
+  "closed": "2026-12-16T06:00",
+  "result_pct": "1.17"
+ }
+}

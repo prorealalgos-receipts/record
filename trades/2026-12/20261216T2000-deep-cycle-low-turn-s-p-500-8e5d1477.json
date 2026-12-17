@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261216T2000-deep-cycle-low-turn-s-p-500-8e5d1477",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "8e5d14776261c41d3dfeb13372f42e423d8c817c51a1447524a0a5600be26f3e",
+ "receipt": {
+  "strategy": "Deep Cycle Low Turn",
+  "market": "S&P 500",
+  "bar": "1 hour",
+  "side": "Long",
+  "opened": "2026-12-14T20:00",
+  "closed": "2026-12-16T20:00",
+  "result_pct": "-0.84"
+ }
+}

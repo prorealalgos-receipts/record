@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261216T0200-price-speed-band-fade-s-p-500-52056646",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "520566461c223150c8624862b835249be240d8565bf00677fe47d3fc555c7547",
+ "receipt": {
+  "strategy": "Price Speed Band Fade",
+  "market": "S&P 500",
+  "bar": "4 hours",
+  "side": "Long",
+  "opened": "2026-12-16T02:00"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261216T2100-deep-momentum-trough-buy-nasdaq-100-22f1d84d",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "22f1d84de34e63e5cc52d5d74ce036e9bbf7f6ff0dae25157557addbcf106d75",
+ "receipt": {
+  "strategy": "Deep Momentum Trough Buy",
+  "market": "Nasdaq 100",
+  "bar": "1 hour",
+  "side": "Long",
+  "opened": "2026-12-15T09:00",
+  "closed": "2026-12-16T21:00",
+  "result_pct": "0.37"
+ }
+}

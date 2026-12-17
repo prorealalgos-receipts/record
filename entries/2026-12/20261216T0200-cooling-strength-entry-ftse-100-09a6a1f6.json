@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261216T0200-cooling-strength-entry-ftse-100-09a6a1f6",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "09a6a1f6ac2c071656238eee42e7f62b2b1cd2fcbb38629f7d7316d9be65cd0c",
+ "receipt": {
+  "strategy": "Cooling Strength Entry",
+  "market": "FTSE 100",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-16T02:00"
+ }
+}

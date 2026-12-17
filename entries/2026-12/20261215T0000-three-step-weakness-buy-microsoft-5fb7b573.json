@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261215T0000-three-step-weakness-buy-microsoft-5fb7b573",
+ "recorded_at": "2026-12-17T06:48:14Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "5fb7b5738b94095ff160257814e48b01cee2563e63e84338a91c97915e654c36",
+ "receipt": {
+  "strategy": "Three Step Weakness Buy",
+  "market": "Microsoft",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-15T00:00"
+ }
+}
