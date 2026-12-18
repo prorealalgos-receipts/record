@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261218T0000-buyer-strength-combo-nasdaq-100-1b166586",
+ "recorded_at": "2026-12-18T06:48:43Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "1b166586dca5d835df1c91dfc9c8ef1d8b41b3935b1f18686c58d689575e5788",
+ "receipt": {
+  "strategy": "Buyer Strength Combo",
+  "market": "Nasdaq 100",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-17T00:00",
+  "closed": "2026-12-18T00:00",
+  "result_pct": "3.57"
+ }
+}

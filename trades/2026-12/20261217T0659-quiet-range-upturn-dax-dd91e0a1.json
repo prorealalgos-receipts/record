@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261217T0659-quiet-range-upturn-dax-dd91e0a1",
+ "recorded_at": "2026-12-18T06:48:43Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "dd91e0a1e0d307c0fe03c3d1f15d272da6d21881730cab518ad2676864ffadda",
+ "receipt": {
+  "strategy": "Quiet Range Upturn",
+  "market": "DAX",
+  "bar": "30 min",
+  "side": "Long",
+  "opened": "2026-12-16T18:00",
+  "closed": "2026-12-17T06:59",
+  "result_pct": "0.59"
+ }
+}

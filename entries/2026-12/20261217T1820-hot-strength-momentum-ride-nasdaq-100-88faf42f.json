@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261217T1820-hot-strength-momentum-ride-nasdaq-100-88faf42f",
+ "recorded_at": "2026-12-18T06:48:43Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "88faf42fd9fba4c64e0aa657570992e1468bebdc0c95c15e23b7dd86a6bd9882",
+ "receipt": {
+  "strategy": "Hot Strength Momentum Ride",
+  "market": "Nasdaq 100",
+  "bar": "10 min",
+  "side": "Long",
+  "opened": "2026-12-17T18:20"
+ }
+}

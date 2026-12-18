@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261217T1910-deep-dip-momentum-flip-s-p-500-37979003",
+ "recorded_at": "2026-12-18T06:48:43Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "379790035a0282930809e385f0a10b031e4e5c95af294d7b7f34c856b022d5c9",
+ "receipt": {
+  "strategy": "Deep Dip Momentum Flip",
+  "market": "S&P 500",
+  "bar": "5 min",
+  "side": "Long",
+  "opened": "2026-12-10T22:40",
+  "closed": "2026-12-17T19:10",
+  "result_pct": "1.97"
+ }
+}
