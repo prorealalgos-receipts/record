@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261218T0000-oscillator-zone-cycle-intel-7ffa6ec4",
+ "recorded_at": "2026-12-19T06:49:25Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "7ffa6ec4dd35900a74503dbf4f5567dc490e474ac69de66a260c0c5c6b73a480",
+ "receipt": {
+  "strategy": "Oscillator Zone Cycle",
+  "market": "Intel",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-18T00:00"
+ }
+}

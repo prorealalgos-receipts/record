@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261218T0000-dip-to-prior-peak-amazon-a4d8b26e",
+ "recorded_at": "2026-12-19T06:49:25Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "a4d8b26e8c4d083eb57c5cfe0a78f18239040bbdef30150ff2da11e80edbdb98",
+ "receipt": {
+  "strategy": "Dip To Prior Peak",
+  "market": "Amazon",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-11T00:00",
+  "closed": "2026-12-18T00:00",
+  "result_pct": "3.81"
+ }
+}

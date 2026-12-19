@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261218T0000-smoothed-extremes-reversion-berkshire-hathaway-080133b1",
+ "recorded_at": "2026-12-19T06:49:25Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "080133b12e87bd013ba827d5a3496572f467a7aff102da40e10516a53c6e4d19",
+ "receipt": {
+  "strategy": "Smoothed Extremes Reversion",
+  "market": "Berkshire Hathaway",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-11T00:00",
+  "closed": "2026-12-18T00:00",
+  "result_pct": "1.11"
+ }
+}

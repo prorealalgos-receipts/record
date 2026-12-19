@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261218T0000-two-bar-range-bottom-buy-jpmorgan-c378a33e",
+ "recorded_at": "2026-12-19T06:49:25Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "c378a33eed86814ce0ab221715f72afb3cc0c0a061923ded25db1a08a35646d1",
+ "receipt": {
+  "strategy": "Two-Bar Range Bottom Buy",
+  "market": "JPMorgan",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-11T00:00",
+  "closed": "2026-12-18T00:00",
+  "result_pct": "0.64"
+ }
+}
