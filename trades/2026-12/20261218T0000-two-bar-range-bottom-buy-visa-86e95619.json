@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261218T0000-two-bar-range-bottom-buy-visa-86e95619",
+ "recorded_at": "2026-12-20T12:46:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "86e956192227f09b275247b8900598181076519bde3b10255474c09abe713a07",
+ "receipt": {
+  "strategy": "Two-Bar Range Bottom Buy",
+  "market": "Visa",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-16T00:00",
+  "closed": "2026-12-18T00:00",
+  "result_pct": "2.73"
+ }
+}

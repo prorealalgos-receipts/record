@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261214T1200-buyer-volume-breakout-usd-jpy-6d75212f",
+ "recorded_at": "2026-12-20T12:46:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "6d75212feba1ab8bf977acd9a9c4a5378d1c63832ad7a18b5bcb1113db1366c9",
+ "receipt": {
+  "strategy": "Buyer Volume Breakout",
+  "market": "USD/JPY",
+  "bar": "4 hours",
+  "side": "Long",
+  "opened": "2026-12-14T12:00"
+ }
+}
