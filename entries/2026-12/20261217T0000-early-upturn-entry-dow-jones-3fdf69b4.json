@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261217T0000-early-upturn-entry-dow-jones-3fdf69b4",
+ "recorded_at": "2026-12-20T06:54:47Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "3fdf69b43d315471d4e3e06af2d6b0c0db2c2f73e549014f18bb1cfca15e988a",
+ "receipt": {
+  "strategy": "Early Upturn Entry",
+  "market": "Dow Jones",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-17T00:00"
+ }
+}

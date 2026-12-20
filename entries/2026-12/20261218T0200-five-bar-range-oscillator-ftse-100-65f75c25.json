@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261218T0200-five-bar-range-oscillator-ftse-100-65f75c25",
+ "recorded_at": "2026-12-20T06:54:47Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "65f75c256d9319d1929d350ec90d8f93706059b91b8ab8672b1f9b8e64c44cc0",
+ "receipt": {
+  "strategy": "Five-Bar Range Oscillator",
+  "market": "FTSE 100",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-18T02:00"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261218T0000-brief-weakness-trend-buy-berkshire-hathaway-d8354d26",
+ "recorded_at": "2026-12-20T06:54:47Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "d8354d2625b56080c93795cb828258d4ce0cf2de29299e93aa6bfb8d27eb4fd8",
+ "receipt": {
+  "strategy": "Brief Weakness Trend Buy",
+  "market": "Berkshire Hathaway",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-11T00:00",
+  "closed": "2026-12-18T00:00",
+  "result_pct": "1.11"
+ }
+}
