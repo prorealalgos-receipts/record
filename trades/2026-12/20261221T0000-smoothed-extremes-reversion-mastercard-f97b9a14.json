@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261221T0000-smoothed-extremes-reversion-mastercard-f97b9a14",
+ "recorded_at": "2026-12-22T06:47:43Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "f97b9a1419d63b41cecb68b42425839ccbd4dd218baa457291f1e4047411fa24",
+ "receipt": {
+  "strategy": "Smoothed Extremes Reversion",
+  "market": "Mastercard",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-15T00:00",
+  "closed": "2026-12-21T00:00",
+  "result_pct": "0.24"
+ }
+}

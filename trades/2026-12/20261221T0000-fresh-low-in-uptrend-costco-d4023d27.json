@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261221T0000-fresh-low-in-uptrend-costco-d4023d27",
+ "recorded_at": "2026-12-22T06:47:43Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "d4023d277894bb21489e71144ef7972b19142e09514fc7f4bf783aa231f6e2c6",
+ "receipt": {
+  "strategy": "Fresh Low In Uptrend",
+  "market": "Costco",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-09T00:00",
+  "closed": "2026-12-21T00:00",
+  "result_pct": "-4.80"
+ }
+}
