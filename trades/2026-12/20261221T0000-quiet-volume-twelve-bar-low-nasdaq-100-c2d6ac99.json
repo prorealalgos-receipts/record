@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261221T0000-quiet-volume-twelve-bar-low-nasdaq-100-c2d6ac99",
+ "recorded_at": "2026-12-22T12:49:01Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "c2d6ac997241812ea99ba4608db96a8d84ce9d32fd473bfc3be9ad101bfc45d6",
+ "receipt": {
+  "strategy": "Quiet Volume Twelve-Bar Low",
+  "market": "Nasdaq 100",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-11-23T00:00",
+  "closed": "2026-12-21T00:00",
+  "result_pct": "8.88"
+ }
+}

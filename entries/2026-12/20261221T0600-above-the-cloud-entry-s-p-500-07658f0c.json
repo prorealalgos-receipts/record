@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261221T0600-above-the-cloud-entry-s-p-500-07658f0c",
+ "recorded_at": "2026-12-22T12:49:01Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "07658f0ce43eca88ac8d88e39c9e107ae6d51ae1e8f7c6f80a1930f90cbaab75",
+ "receipt": {
+  "strategy": "Above The Cloud Entry",
+  "market": "S&P 500",
+  "bar": "4 hours",
+  "side": "Long",
+  "opened": "2026-12-21T06:00"
+ }
+}

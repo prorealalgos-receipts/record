@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261221T0000-widening-gap-momentum-dow-jones-aeff8faf",
+ "recorded_at": "2026-12-22T12:49:01Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "aeff8fafc20c0ac5d01ce778cd37605eb69d16843f2b555a272186ffb8b7643f",
+ "receipt": {
+  "strategy": "Widening Gap Momentum",
+  "market": "Dow Jones",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-21T00:00"
+ }
+}

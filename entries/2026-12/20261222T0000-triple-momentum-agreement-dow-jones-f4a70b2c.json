@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261222T0000-triple-momentum-agreement-dow-jones-f4a70b2c",
+ "recorded_at": "2026-12-22T12:49:01Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "f4a70b2cb2672da0e271da2929b381682dd6a7aecf17e90ac99058d5b9fc764e",
+ "receipt": {
+  "strategy": "Triple Momentum Agreement",
+  "market": "Dow Jones",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-22T00:00"
+ }
+}

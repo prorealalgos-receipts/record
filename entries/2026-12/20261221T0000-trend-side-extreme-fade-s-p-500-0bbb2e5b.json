@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261221T0000-trend-side-extreme-fade-s-p-500-0bbb2e5b",
+ "recorded_at": "2026-12-22T12:49:01Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "0bbb2e5b6483691f34fe96f8182ceff89f61d782d4ed9e89684ba8a5683c1499",
+ "receipt": {
+  "strategy": "Trend Side Extreme Fade",
+  "market": "S&P 500",
+  "bar": "Daily",
+  "side": "Short",
+  "opened": "2026-12-21T00:00"
+ }
+}

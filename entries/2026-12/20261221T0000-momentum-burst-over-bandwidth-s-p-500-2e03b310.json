@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261221T0000-momentum-burst-over-bandwidth-s-p-500-2e03b310",
+ "recorded_at": "2026-12-22T12:49:01Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "2e03b3101f9fb710e0e790c62e04b601b4ab9a76c023259ac7233faa7308c069",
+ "receipt": {
+  "strategy": "Momentum Burst Over Bandwidth",
+  "market": "S&P 500",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-21T00:00"
+ }
+}
