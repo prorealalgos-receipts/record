@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261215T1608-undercut-recovery-candle-dow-jones-da0efa1f",
+ "recorded_at": "2026-12-23T06:47:40Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "da0efa1f4b29dd53cee124d42b3bed0ce88c00aac2d66cc6043c47dfab28991d",
+ "receipt": {
+  "strategy": "Undercut Recovery Candle",
+  "market": "Dow Jones",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-11-26T00:00",
+  "closed": "2026-12-15T16:08",
+  "result_pct": "-4.01"
+ }
+}

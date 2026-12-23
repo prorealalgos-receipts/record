@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261217T1719-zero-lag-washout-reclaim-dax-aefb038a",
+ "recorded_at": "2026-12-23T06:47:40Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "aefb038afcfcc2c91cb36bc04ad553d5a949f56276ca865e1632beb45b40c969",
+ "receipt": {
+  "strategy": "Zero-Lag Washout Reclaim",
+  "market": "DAX",
+  "bar": "1 hour",
+  "side": "Long",
+  "opened": "2026-12-16T18:00",
+  "closed": "2026-12-17T17:19",
+  "result_pct": "0.99"
+ }
+}
