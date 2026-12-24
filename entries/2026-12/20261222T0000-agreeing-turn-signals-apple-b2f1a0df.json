@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261222T0000-agreeing-turn-signals-apple-b2f1a0df",
+ "recorded_at": "2026-12-24T06:49:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "b2f1a0dfd304cbb04290ddc0a61a0b3f60a3a45a780540f28786ad0a27116d37",
+ "receipt": {
+  "strategy": "Agreeing Turn Signals",
+  "market": "Apple",
+  "bar": "Daily",
+  "side": "Short",
+  "opened": "2026-12-22T00:00"
+ }
+}

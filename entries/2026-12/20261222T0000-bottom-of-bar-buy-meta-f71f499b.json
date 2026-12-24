@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261222T0000-bottom-of-bar-buy-meta-f71f499b",
+ "recorded_at": "2026-12-24T06:49:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "f71f499bc3f1ddadeda2c8295b6c0b6cc4838bc3f303adabd50cec28928b36e0",
+ "receipt": {
+  "strategy": "Bottom Of Bar Buy",
+  "market": "Meta",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-22T00:00"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261223T0000-tight-envelope-breakout-apple-4f6779ad",
+ "recorded_at": "2026-12-24T06:49:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "4f6779ad51e0cb15982c86ce6f9ca5c9d4de4ad03d852500b65265909b4b704d",
+ "receipt": {
+  "strategy": "Tight Envelope Breakout",
+  "market": "Apple",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-23T00:00"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261222T0000-five-pattern-dip-buyer-meta-24b3ec22",
+ "recorded_at": "2026-12-24T06:49:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "24b3ec2241f260938c83d02fb909d32b085d1b4472549f93ed09c910b99a5b8c",
+ "receipt": {
+  "strategy": "Five-Pattern Dip Buyer",
+  "market": "Meta",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-21T00:00",
+  "closed": "2026-12-22T00:00",
+  "result_pct": "0.57"
+ }
+}

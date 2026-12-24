@@ -1,0 +1,15 @@
+{
+ "schema": "trade-entry/1",
+ "id": "20261222T0000-blended-trend-band-break-apple-216364d2",
+ "recorded_at": "2026-12-24T06:49:09Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "216364d2aa978b9a393dfef917ad8db119fad83406520ebef0e8c57a6088622e",
+ "receipt": {
+  "strategy": "Blended Trend Band Break",
+  "market": "Apple",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-22T00:00"
+ }
+}
