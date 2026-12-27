@@ -6,7 +6,7 @@ Two things are kept here, and nothing is changed after it is added.
 |---|---|
 | `code/` | Fingerprints of the strategy files, one list per date. The code itself is not here. |
 | `trades/` | A receipt for every closed trade of the strategies, from 12 December 2026 on, kept by month. |
-| `entries/` | A receipt for every trade when it opens, from 12 December 2026 on, kept by month. |
+| `entries/` | For every trade when it opens: from 12 to 26 December 2026 a receipt of the entry; since 26 December 2026 only a commitment, a salted hash that names nothing. The entry and its salt are published in the trade's closing receipt after the exit (`entry_commitment`), so a trade is shown only after it has closed. Kept by month. |
 
 The website shows the same record at [prorealalgos.com/record](https://www.prorealalgos.com/record/) and every
 receipt at [prorealalgos.com/tradereceipts](https://www.prorealalgos.com/tradereceipts/).

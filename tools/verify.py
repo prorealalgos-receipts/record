@@ -3,8 +3,11 @@
 
     python3 tools/verify.py trade trades/2026-12/<id>.json        does the receipt match its fingerprint?
     python3 tools/verify.py trades                                 the same for every receipt
-    python3 tools/verify.py entry entries/2026-12/<id>.json       does the entry receipt match its fingerprint?
-    python3 tools/verify.py entries                                every entry receipt, and which of them have closed
+    python3 tools/verify.py entry entries/2026-12/<id>.json       does the entry receipt (or commitment) match?
+    python3 tools/verify.py entries                                every entry receipt and commitment, and which have closed
+
+Since 26 December 2026 a trade's entry is published only as a commitment: a salted hash, with nothing that names the
+trade. The entry itself and its salt follow in the trade's closing receipt (entry_commitment) after the exit.
     python3 tools/verify.py code <your file> [code/<date>.json]    is this exact file among the fingerprints?
     python3 tools/verify.py list code/<date>.json                  does the list match its root?
 
@@ -26,10 +29,37 @@ def leaves_of(d):
     return d.get('leaves') or [e['sha256'] for e in d.get('list') or []]
 
 
+def closing_of(cid):
+    """The closing receipt that reveals the entry of commitment cid, or None while the trade is open."""
+    for f in glob.glob(os.path.join(HERE, 'trades', '*', '*.json')):
+        with open(f, encoding='utf-8') as fh:
+            d = json.load(fh)
+        if (d.get('entry_commitment') or {}).get('id') == cid:
+            return d
+    return None
+
+
 def trade(path):
     with open(path, encoding='utf-8') as fh:
         a = json.load(fh)
+    if a.get('schema') == 'trade-entry-commitment/1':   # an entry commitment: checked against the closing receipt
+        d = closing_of(a['id'])
+        if not d:
+            print('OPEN ' + os.path.relpath(path, HERE) + ' (a commitment: the entry and its salt follow after the exit)')
+            return True
+        c = d['entry_commitment']
+        ok = receipt_hash(dict(c['entry'], salt=c['salt'])) == a['hash'] == c['hash']
+        print(('OK   ' if ok else 'FAIL ') + os.path.relpath(path, HERE) + ' (revealed by ' + d['id'] + ')')
+        return ok
     ok = receipt_hash(a['receipt']) == a['hash']
+    c = a.get('entry_commitment')
+    if c:   # a closing receipt that reveals its entry commitment
+        try:
+            with open(os.path.join(HERE, c['path']), encoding='utf-8') as fh:
+                committed = json.load(fh)['hash']
+        except Exception:
+            committed = None
+        ok = ok and receipt_hash(dict(c['entry'], salt=c['salt'])) == c['hash'] == committed
     print(('OK   ' if ok else 'FAIL ') + os.path.relpath(path, HERE))
     return ok
 
@@ -54,7 +84,8 @@ def main():
         n = 0
         for f in files:
             with open(f, encoding='utf-8') as fh:
-                n += five(json.load(fh)['receipt']) in closed
+                e = json.load(fh)
+            n += (five(e['receipt']) in closed) if 'receipt' in e else bool(closing_of(e['id']))
         print('%d entry receipts, %d do not match; %d of them have closed since, with a closing receipt' % (len(files), len(bad), n))
         sys.exit(1 if bad else 0)
     if v[0] == 'trades':

@@ -7,8 +7,10 @@ commit and push them. Standard library only.
 <strategies.json> is the list of strategies the website publishes. For every strategy it carries the last 8 closed
 trades, lt: [opened, closed, result in percent, side (1 long, -1 short)], and the open positions, op: [opened, side]. Each
 trade that closed on START or later gets a receipt in trades/, and each trade that opened on START or later gets an entry
-receipt in entries/ (12 Dec 2026), under the name, market and bar size the website shows. An entry receipt holds the
-same five values the trade's closing receipt carries later: strategy, market, bar, side and opened.
+commitment in entries/ (26 Dec 2026, our lawyer's memo: a trade is shown only after it has closed). An entry commitment
+holds only a salted hash of the entry (strategy, market, bar, side and opened, with a random salt kept in private/, which
+git never sees); the entry and its salt are published in the trade's closing receipt (entry_commitment), so anyone can
+check that the entry was recorded when it happened. Until 26 Dec 2026 entry receipts held the entry itself.
 
 --codes is a folder with the website's code-fingerprints-YYYY-MM-DD.json lists. A list that is not here yet is copied,
 byte for byte, to code/YYYY-MM-DD.json.
@@ -22,6 +24,7 @@ import glob
 import json
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import sys
@@ -146,6 +149,15 @@ def main():
             known[key(f['receipt'])] = f['hash']
         except Exception:
             notes.append('could not read %s' % os.path.relpath(p, HERE))
+    # the private salts of the entry commitments (never committed: private/ is in .gitignore)
+    priv_p = os.path.join(HERE, 'private', 'entry-salts.json')
+    try:
+        with open(priv_p, encoding='utf-8') as fh:
+            priv = json.load(fh)
+    except Exception:
+        priv = {}
+    priv0 = json.dumps(priv, sort_keys=True)
+    ekey = lambda e: '|'.join([e['strategy'], e['market'], e['bar'], e['side'], str(e['opened'])[:16]])
     receipts = 0
     for x, t in trades_of(catalog):
         r = receipt_of(x, t)
@@ -160,33 +172,54 @@ def main():
         i = ident(r, h)
         path = os.path.join(HERE, 'trades', r['closed'][:7], i + '.json')
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        doc = {'schema': 'trade-receipt/1', 'id': i, 'recorded_at': stamp, 'hash_algorithm': 'sha256',
+               'leaf_format': 'sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)',
+               'hash': h, 'receipt': r}
+        c = priv.get(ekey(r))
+        if c:   # the entry this trade's commitment hid, and its salt: sha256(entry with salt) is the committed hash
+            e = {kk: r[kk] for kk in ('strategy', 'market', 'bar', 'side', 'opened')}
+            doc['entry_commitment'] = {'id': c['id'], 'path': c['path'], 'hash': c['hash'], 'entry': dict(c.get('entry') or e), 'salt': c['salt']}
         with open(path, 'w', encoding='utf-8') as fh:
-            json.dump({'schema': 'trade-receipt/1', 'id': i, 'recorded_at': stamp, 'hash_algorithm': 'sha256',
-                       'leaf_format': 'sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)',
-                       'hash': h, 'receipt': r}, fh, indent=1, ensure_ascii=False)
+            json.dump(doc, fh, indent=1, ensure_ascii=False)
             fh.write('\n')
         known[k] = h
         added.append(os.path.relpath(path, HERE))
         receipts += 1
 
-    # the entry receipts (12 Dec 2026): a trade that opened on START or later, once, never rewritten
+    # the entry commitments (26 Dec 2026, our lawyer's memo, section 7): a trade that opened on START or later gets, once,
+    # a salted hash of its entry, and nothing that names it; the details and the salt follow in its closing receipt
     entries = 0
     for x, o in opens_of(catalog):
         e = entry_of(x, o)
         if e['opened'][:10] < a.start or e['opened'][:10] > late:
             continue
-        h = receipt_hash(e)
-        i = ident(e, h, 'opened')
+        if ekey(e) in priv:
+            continue
+        old = os.path.join(HERE, 'entries', e['opened'][:7], re.sub(r'[^0-9T]', '', e['opened']) + '-' + slug(e['strategy']) + '-' + slug(e['market']) + '-')
+        if glob.glob(old + '*.json'):   # published the old way, with its details, before 26 Dec 2026
+            continue
+        salt = secrets.token_hex(16)
+        h = receipt_hash(dict(e, salt=salt))
+        i = re.sub(r'[^0-9]', '', e['opened'][:10]) + '-commitment-' + h[:8]
         path = os.path.join(HERE, 'entries', e['opened'][:7], i + '.json')
         if os.path.exists(path):
             continue
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, 'w', encoding='utf-8') as fh:
-            json.dump({'schema': 'trade-entry/1', 'id': i, 'recorded_at': stamp, 'hash_algorithm': 'sha256',
-                       'leaf_format': 'sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)',
-                       'hash': h, 'receipt': e}, fh, indent=1, ensure_ascii=False)
+            json.dump({'schema': 'trade-entry-commitment/1', 'id': i, 'recorded_at': stamp, 'hash_algorithm': 'sha256',
+                       'leaf_format': 'sha256(the entry with its salt as JSON: keys sorted, no spaces, UTF-8, no trailing newline); '
+                                      'the entry (strategy, market, bar, side, opened) and the salt are published in the trade\'s '
+                                      'closing receipt, under entry_commitment, after the exit',
+                       'hash': h}, fh, indent=1, ensure_ascii=False)
             fh.write('\n')
+        priv[ekey(e)] = {'id': i, 'path': os.path.relpath(path, HERE), 'hash': h, 'salt': salt, 'entry': e, 'at': stamp}
+        added.append(os.path.relpath(path, HERE))
         entries += 1
+    if json.dumps(priv, sort_keys=True) != priv0:   # the salts first, so a commitment is never published without its salt kept
+        os.makedirs(os.path.dirname(priv_p), exist_ok=True)
+        with open(priv_p + '.part', 'w', encoding='utf-8') as fh:
+            json.dump(priv, fh, indent=1, ensure_ascii=False, sort_keys=True)
+        os.replace(priv_p + '.part', priv_p)
 
     def told(nr, nl, ne=0):
         msg = []
