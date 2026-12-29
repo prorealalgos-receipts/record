@@ -1,0 +1,8 @@
+{
+ "schema": "trade-entry-commitment/1",
+ "id": "20261228-commitment-763f5542",
+ "recorded_at": "2026-12-29T06:48:57Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(the entry with its salt as JSON: keys sorted, no spaces, UTF-8, no trailing newline); the entry (strategy, market, bar, side, opened) and the salt are published in the trade's closing receipt, under entry_commitment, after the exit",
+ "hash": "763f5542c1425a50319d6efe45d170fbfaa3e3b065283ff190b8dce785772705"
+}
