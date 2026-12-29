@@ -13,7 +13,8 @@ git never sees); the entry and its salt are published in the trade's closing rec
 check that the entry was recorded when it happened. Until 26 Dec 2026 entry receipts held the entry itself.
 
 --codes is a folder with the website's code-fingerprints-YYYY-MM-DD.json lists. A list that is not here yet is copied,
-byte for byte, to code/YYYY-MM-DD.json.
+byte for byte, to code/YYYY-MM-DD.json; a second list made on the same day (code-fingerprints-YYYY-MM-DD-2.json) to
+code/YYYY-MM-DD-2.json.
 
 Nothing is ever rewritten. A receipt or a list that is here stands. If a trade later comes back with a different result,
 its first receipt stays and the difference is reported.
@@ -116,7 +117,7 @@ def main():
     lists = 0
     if a.codes:
         for src in sorted(glob.glob(os.path.join(a.codes, 'code-fingerprints-*.json'))):
-            m = re.search(r'code-fingerprints-(\d{4}-\d\d-\d\d)\.json$', src)
+            m = re.search(r'code-fingerprints-(\d{4}-\d\d-\d\d)(-\d+)?\.json$', src)
             if not m:
                 continue
             with open(src, 'rb') as fh:
@@ -127,11 +128,11 @@ def main():
             except Exception:
                 notes.append('left out %s: not a whole fingerprint list' % os.path.basename(src))
                 continue
-            dst = os.path.join(HERE, 'code', m.group(1) + '.json')
+            dst = os.path.join(HERE, 'code', m.group(1) + (m.group(2) or '') + '.json')
             if os.path.exists(dst):
                 with open(dst, 'rb') as fh:
                     if fh.read() != data:
-                        notes.append('kept code/%s.json as recorded: the website has a different list under that date' % m.group(1))
+                        notes.append('kept code/%s.json as recorded: the website has a different list under that name' % (m.group(1) + (m.group(2) or '')))
                 continue
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             shutil.copyfile(src, dst)
