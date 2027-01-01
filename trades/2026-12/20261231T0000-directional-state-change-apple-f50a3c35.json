@@ -1,0 +1,30 @@
+{
+ "schema": "trade-receipt/1",
+ "id": "20261231T0000-directional-state-change-apple-f50a3c35",
+ "recorded_at": "2027-01-01T06:48:25Z",
+ "hash_algorithm": "sha256",
+ "leaf_format": "sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)",
+ "hash": "f50a3c35e41f0df8eed1fdf650ddc351499bbae81e24949eaa1aedeb2d2c0b7e",
+ "receipt": {
+  "strategy": "Directional State Change",
+  "market": "Apple",
+  "bar": "Daily",
+  "side": "Long",
+  "opened": "2026-12-28T00:00",
+  "closed": "2026-12-31T00:00",
+  "result_pct": "-2.11"
+ },
+ "entry_commitment": {
+  "id": "20261228-commitment-763f5542",
+  "path": "entries/2026-12/20261228-commitment-763f5542.json",
+  "hash": "763f5542c1425a50319d6efe45d170fbfaa3e3b065283ff190b8dce785772705",
+  "entry": {
+   "bar": "Daily",
+   "market": "Apple",
+   "opened": "2026-12-28T00:00",
+   "side": "Long",
+   "strategy": "Directional State Change"
+  },
+  "salt": "0cf5604c6e10a62a7e2cf5b99f805154"
+ }
+}
